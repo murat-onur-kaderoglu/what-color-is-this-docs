@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Color Is This? — for Mac</title>
+<style>
+  :root { --a: #FF7E5F; --b: #7F5AF0; }
+  body { font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; margin: 0; color: #222; }
+  header { padding: 80px 24px 60px; text-align: center; color: white;
+           background: radial-gradient(circle at 20% 20%, #FEB47B, transparent 50%),
+                       radial-gradient(circle at 80% 30%, #FF6FD8, transparent 50%),
+                       radial-gradient(circle at 30% 90%, #0EA5E9, transparent 50%),
+                       linear-gradient(135deg, var(--b), var(--a)); }
+  h1 { font-family: "New York", Georgia, serif; font-size: 3em; margin: .2em 0; }
+  main { max-width: 860px; margin: 0 auto; padding: 40px 24px; }
+  img.shot { width: 100%; border-radius: 16px; box-shadow: 0 20px 60px rgba(0,0,0,.25); margin: 24px 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+  .card { padding: 16px; border-radius: 14px; background: rgba(127,127,127,.08); }
+  footer { text-align: center; padding: 40px; color: #888; }
+  @media (prefers-color-scheme: dark) { body { background: #161616; color: #e8e8e8; } }
+</style>
+</head>
+<body>
+<header>
+  <img src="screenshots/icon.png" width="120" alt="App icon">
+  <h1>What Color Is This?</h1>
+  <p>Click any pixel on your screen. Know its name, its code and the colors that go with it.</p>
+</header>
+<main>
+  <div class="grid">
+    <div class="card"><strong>👀 Everyone</strong><br>Names in plain words, colors that match, readable text tips.</div>
+    <div class="card"><strong>🖌️ Designer</strong><br>HSB, CMYK, LAB, harmonies, tints & shades, WCAG contrast.</div>
+    <div class="card"><strong>&lt;/&gt; Developer</strong><br>CSS, Tailwind class, SwiftUI, UIKit, Compose, 50–950 scales.</div>
+    <div class="card"><strong>🎨 Artist</strong><br>Value, temperature, complements, paint-like mixing.</div>
+  </div>
+  <img class="shot" src="screenshots/appstore-1.png" alt="Screenshot">
+
+  <h2>Support</h2>
+  <p><strong>Where is the app?</strong> It lives in your menu bar (top-right of the screen) — look for the eyedropper icon.</p>
+  <p><strong>Shortcut:</strong> press ⌃⌥⌘C in any app, then click a pixel. The color is copied right away.</p>
+  <p><strong>Snapshots don't appear?</strong> Allow the app in System Settings › Privacy &amp; Security › Screen Recording, then restart it.</p>
+  <p>Anything else: <a href="mailto:m.onurkaderoglu@gmail.com">m.onurkaderoglu@gmail.com</a> · <a href="privacy.html">Privacy Policy</a></p>
+</main>
+<footer>© 2026 Murat Onur Kaderoğlu</footer>
+</body>
+</html>
