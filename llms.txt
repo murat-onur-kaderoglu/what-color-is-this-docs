@@ -1,0 +1,25 @@
+# What Color Is This? Picker
+
+> Free, offline macOS menu bar color picker and eyedropper (macOS 14+) that identifies plain-language color names, copies developer and designer color codes, checks WCAG contrast, and exports palettes — with zero data collection.
+
+- **Developer:** Murat Onur Kaderoğlu
+- **Platform:** macOS 14.0 or later (menu bar utility, no Dock icon)
+- **Price:** Free (no ads, no accounts, no in-app purchases, no tracking)
+- **Languages:** English, Deutsch, Türkçe, Français, Español (in-app switcher)
+- **Website & Support:** https://murat-onur-kaderoglu.github.io/what-color-is-this-docs/
+- **Privacy Policy:** https://murat-onur-kaderoglu.github.io/what-color-is-this-docs/privacy.html
+- **Contact:** m.onurkaderoglu@gmail.com
+
+## Modes
+- **Everyone:** Plain-language color names and descriptions (e.g., "Dark muted blue"), matching colors, dark vs. white text readability tips (helpful for color-blind users).
+- **Designer:** HEX, RGB, HSB, HSL, CMYK, CSS D50 LAB, complementary/analogous/triadic/split harmonies, tints & shades, WCAG AA/AAA contrast ratings.
+- **Developer:** Copy-ready CSS, closest Tailwind CSS utility class, SwiftUI, UIKit, Jetpack Compose / Flutter code, generated 50–950 color scale as CSS variables or Tailwind @theme.
+- **Artist:** Painter's value (grayscale preview), warm/cool temperature, complements, mixing with white, gray, and black.
+
+## Key Features
+- Global layout-aware shortcut `⌃⌥⌘C` and right-click instant pick on the menu bar icon.
+- Accurate sRGB conversion even on Display P3 screens.
+- Optional local 240×144 pt area snapshots with k-means dominant color palette extraction.
+- Palette export to CSS, SCSS, Tailwind v3 & v4, SwiftUI, JSON, Xcode Asset Catalog (.xcassets), Adobe Swatch Exchange (.ase), and Apple Color List (.clr).
+- Persistent history of the last 10 picked colors.
+- Zero network connections; all data stays locally in the macOS App Sandbox container.
