@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://murat-onur-kaderoglu.github.io/what-color-is-this-docs/sitemap.xml
